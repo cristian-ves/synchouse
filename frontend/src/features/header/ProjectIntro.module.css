@@ -1,0 +1,11 @@
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  max-width: 75ch;
+  color: var(--ink);
+}
+
+.hint {
+  color: var(--mute);
+}
