@@ -20,7 +20,7 @@ export function AppHeader() {
     <header className={styles.bar}>
       <div className={styles.inner}>
         <div>
-          <h1 className={styles.name}>REDXela</h1>
+          <h1 className={styles.name}>SyncHouse</h1>
           <p className={styles.tagline}>Distribution center simulator</p>
         </div>
         <div className={styles.status}>
