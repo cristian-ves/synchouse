@@ -4,7 +4,7 @@ A distribution center simulator that makes operating system concurrency visible.
 
 Built for the Operating Systems 2 course at the University of San Carlos of Guatemala.
 
-**Live demo:** https://redxela.netlify.app (the backend runs on a free tier, so the first load can take a while)
+**Live demo:** https://synchouse.netlify.app (the backend runs on a free tier, so the first load can take a while)
 
 ![Overview](docs/img/01-vista-general.png)
 
